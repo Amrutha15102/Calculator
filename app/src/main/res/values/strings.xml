@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyCalculator</string>
+    <string name="enter_numbers">Enter numbers</string>
+    <string name="div_zero">Error: Div by 0</string>
+</resources>
